@@ -1,0 +1,372 @@
+body{
+
+    margin: 0;
+
+    padding: 0;
+
+    background:
+    linear-gradient(to bottom,
+    #1e66d0,
+    #071c47,
+    #020d24);
+
+    color: white;
+
+    text-align: center;
+
+    font-family:
+    Georgia,
+    'Times New Roman',
+    serif;
+}
+
+
+/* PORTADA */
+
+.inicio{
+
+    width: 100%;
+
+    height: 650px;
+
+    object-fit: cover;
+
+    border-bottom:
+    5px solid white;
+}
+
+
+/* CONTENIDO */
+
+.contenido-header{
+
+    width: 85%;
+
+    margin: auto;
+}
+
+
+/* TITULOS */
+
+h1{
+
+    font-size: 70px;
+
+    letter-spacing: 6px;
+
+    margin-top: 30px;
+
+    text-shadow:
+    3px 3px 12px black;
+}
+
+
+h2{
+
+    font-size: 40px;
+
+    text-shadow:
+    2px 2px 8px black;
+}
+
+
+/* ESLOGAN */
+
+.eslogan{
+
+    font-size: 25px;
+
+    line-height: 45px;
+
+    margin-top: 25px;
+}
+
+
+/* SECCIONES */
+
+.informacion p{
+
+    width: 85%;
+
+    margin: auto;
+
+    font-size: 28px;
+
+    line-height: 45px;
+
+    text-align: center;}
+.tabla-precios,
+.galeria-section,
+.reserva,
+.contacto{
+
+    margin-top: 90px;
+}
+
+
+
+
+/* TABLA */
+
+table{
+
+    width: 90%;
+
+    margin: auto;
+
+    border-collapse: collapse;
+
+    background:
+    rgba(255,255,255,0.95);
+
+    color: black;
+
+    overflow: hidden;
+
+    border-radius: 18px;
+}
+
+
+th{
+
+    background:
+    linear-gradient(to right,
+    #0d47a1,
+    #2a7cff);
+
+    color: white;
+
+    padding: 20px;
+
+    font-size: 24px;
+}
+
+
+td{
+
+    padding: 20px;
+
+    font-size: 20px;
+}
+
+
+table,
+th,
+td{
+
+    border:
+    2px solid #d0d0d0;
+}
+
+
+/* BOTONES */
+
+button{
+
+    background:
+    linear-gradient(to right,
+    #ffffff,
+    #c5dcff);
+
+    color: #052a63;
+
+    border: none;
+
+    padding: 22px 40px;
+
+    margin: 15px;
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    border-radius: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+button:hover{
+
+    transform: scale(1.08);
+}
+
+
+/* GALERIA */
+
+#galeria{
+
+    margin-top: 40px;
+}
+
+
+.foto{
+
+    width: 350px;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    margin: 18px;
+
+    border-radius: 15px;
+
+    border: 4px solid white;
+
+    box-shadow:
+    0px 0px 18px black;
+}
+
+
+/* FORMULARIO */
+
+form{
+
+    width: 75%;
+
+    margin: auto;
+
+    background:
+    rgba(255,255,255,0.12);
+
+    padding: 40px;
+
+    border-radius: 20px;
+}
+
+
+/* INPUTS */
+
+input,
+select{
+
+    width: 80%;
+
+    padding: 16px;
+
+    margin: 15px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    font-size: 18px;
+}
+
+
+/* CHECKBOX */
+
+.check{
+
+    display: block;
+
+    margin-top: 15px;
+
+    font-size: 22px;
+}
+
+
+/* MENSAJE */
+
+#mensaje{
+
+    margin-top: 35px;
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+    color: #ffe082;
+}
+
+
+/* CONTACTO */
+
+.contacto{
+
+    padding-bottom: 80px;
+}
+
+
+.contacto p{
+
+    font-size: 24px;
+
+    line-height: 40px;
+}
+
+/* BOTON RESERVA */
+
+.boton-reserva{
+
+    margin-bottom: 40px;
+}
+
+
+/* FORMULARIO OCULTO */
+
+.oculto{
+
+    display: none;
+}
+
+
+/* FORMULARIO */
+
+form{
+
+    text-align: left;
+}
+
+
+/* LABELS */
+
+form label{
+
+    display: block;
+
+    margin-left: 9%;
+
+    margin-top: 15px;
+
+    font-size: 22px;
+}
+
+
+/* INPUTS */
+
+input,
+select{
+
+    display: block;
+}
+
+/* TITULO BOTON RESERVA */
+
+.titulo-reserva{
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    display: inline-block;
+
+    padding: 15px 30px;
+
+    border-radius: 15px;
+}
+
+
+/* EFECTO AL PASAR EL CURSOR */
+
+.titulo-reserva:hover{
+
+    background: rgba(255,255,255,0.15);
+
+    transform: scale(1.05);
+
+    box-shadow: 0px 0px 20px rgba(255,255,255,0.3);
+}

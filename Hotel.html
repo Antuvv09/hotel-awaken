@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hotel Awaken</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- PORTADA -->
+
+    <header>
+
+        <img src="images/inicio.jpg" class="inicio">
+
+        <div class="contenido-header">
+
+            <h1>HOTEL AWAKEN</h1>
+
+            <h2>"Despierta en el paraiso que mereces"</h2>
+
+            <p class="eslogan">
+
+                Hotel Awaken es mucho más que un lugar para descansar.
+                Es una experiencia creada para quienes desean vivir
+                comodidad, exclusividad y tranquilidad en un solo lugar.
+                Disfruta de habitaciones premium, restaurantes de lujo,
+                vistas impresionantes, piscinas públicas gratuitas,
+                servicio personalizado y espacios diseñados para crear
+                recuerdos inolvidables. 
+
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- INFORMACION -->
+
+    <section class="informacion">
+
+        <h2>¿POR QUÉ ELEGIR HOTEL AWAKEN?</h2>
+
+        <p>
+
+            Somos uno de los hoteles turísticos más exclusivos,
+            ofreciendo experiencias de alto nivel, atención de calidad,
+            áreas modernas y servicios pensados para brindar
+            comodidad absoluta durante toda tu estadía. 
+
+        </p>
+
+    </section>
+
+
+    <!-- TARIFAS -->
+
+    <section class="tabla-precios">
+
+        <h2>TARIFAS Y SERVICIOS</h2>
+
+        <table>
+
+            <tr>
+
+                <th>Habitación</th>
+
+                <th>Servicios</th>
+
+                <th>Tarifa</th>
+
+            </tr>
+
+
+            <tr>
+
+                <td>Individual Deluxe</td>
+
+                <td>
+                    WiFi + TV + Desayuno + Piscina pública
+                </td>
+
+                <td>RD$ 12,500</td>
+
+            </tr>
+
+
+            <tr>
+
+                <td>Habitación Doble Premium</td>
+
+                <td>
+                    Vista al mar + Restaurante + Piscina pública
+                </td>
+
+                <td>RD$ 22,000</td>
+
+            </tr>
+
+
+            <tr>
+
+                <td>Suite Presidencial</td>
+
+                <td>
+                    Todo incluido + Jacuzzi + Servicio VIP
+                </td>
+
+                <td>RD$ 45,000</td>
+
+            </tr>
+
+
+            <tr>
+
+                <td>Piscina Privada / Termal</td>
+
+                <td>
+                    Acceso privado exclusivo
+                </td>
+
+                <td>RD$ 8,000</td>
+
+            </tr>
+
+        </table>
+
+    </section>
+
+
+    <!-- GALERIA -->
+
+    <section class="galeria-section">
+
+        <h2 class="titulo-galeria">
+
+            GALERÍA DE IMÁGENES
+
+        </h2>
+
+
+        <button onclick="mostrarGaleria(habitaciones)">
+            HABITACIONES
+        </button>
+
+        <button onclick="mostrarGaleria(piscinas)">
+            PISCINAS
+        </button>
+
+        <button onclick="mostrarGaleria(comidas)">
+            COMIDAS
+        </button>
+
+
+        <div id="galeria"></div>
+
+    </section>
+
+
+    <!-- RESERVAS -->
+
+    <section class="reserva">
+
+        
+
+<h2 class="titulo-reserva"
+onclick="mostrarFormulario()">
+
+    EMPEZAR A RESERVAR
+
+</h2>
+        <form id="formulario" class="oculto">
+
+
+            <input type="text"
+            id="nombre"
+            placeholder="Nombre completo">
+
+
+            <input type="email"
+            id="correo"
+            placeholder="Correo electrónico">
+
+
+            <input type="text"
+            id="telefono"
+            placeholder="Número de teléfono">
+
+
+            <label>Fecha de entrada</label>
+
+            <input type="date" id="entrada">
+
+
+            <label>Fecha de salida</label>
+
+            <input type="date" id="salida">
+
+
+            <select id="habitacion">
+
+                <option value="">
+                    Tipo de habitación
+                </option>
+
+                <option>
+                    Individual Deluxe
+                </option>
+
+                <option>
+                    Habitación Doble Premium
+                </option>
+
+                <option>
+                    Suite Presidencial
+                </option>
+
+            </select>
+
+
+            <input type="number"
+            id="personas"
+            placeholder="Cantidad de personas">
+
+
+            <!-- OPCIONES -->
+
+            <h3>OPCIONES ADICIONALES</h3>
+
+
+            <label class="check">
+
+                <input type="checkbox" id="desayuno">
+
+                Desayuno incluido
+
+            </label>
+
+
+            <label class="check">
+
+                <input type="checkbox" id="transporte">
+
+                Transporte privado
+
+            </label>
+
+
+            <label class="check">
+
+                <input type="checkbox" id="vista">
+
+                Vista al mar
+
+            </label>
+
+
+            <label class="check">
+
+                <input type="checkbox" id="cama">
+
+                Cama extra
+
+            </label>
+
+
+            <!-- BOTON -->
+
+            <button type="button"
+            onclick="reservar()">
+
+                GUARDAR RESERVA
+
+            </button>
+
+        </form>
+
+
+        <!-- MENSAJE -->
+
+        <p id="mensaje"></p>
+
+    </section>
+
+
+    <!-- CONTACTO -->
+
+    <section class="contacto">
+
+        <h2>CONTACTO</h2>
+
+        <p>
+            Dirección:
+            Avenida Paradise Beach, Punta Cana,
+            República Dominicana
+        </p>
+
+        <p>
+            Teléfono:
+            +1 (809) 555-2026
+        </p>
+
+        <p>
+            Correo:
+            hotelawaken@gmail.com
+        </p>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
